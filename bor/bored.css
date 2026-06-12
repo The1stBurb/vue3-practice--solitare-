@@ -1,0 +1,11 @@
+#loginStuff{
+    display:flex;
+    flex-direction:column;
+    width: calc(100% / 5);
+}
+#loginStuff input{
+    margin-left:5px;
+}
+#loginStuff button{
+    width: calc(100% / 4);
+}

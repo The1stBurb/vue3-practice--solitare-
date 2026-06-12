@@ -1,0 +1,70 @@
+:root{
+    --card-height:100px;
+    --card-width:60px;
+    --border-radius:5px;
+}
+body{
+    background-color:#888;
+}
+
+.card{
+    width:var(--card-width);
+    border:3px solid #f0f;
+    font-weight:bold;
+    font-size:1.2em;
+    display:flex;
+    align-items:stretch;
+    justify-content:space-between;
+    flex-direction:column;
+    /* border-radius:var(--border-radius); */
+}
+.card-full{
+    height:var(--card-height);
+    border-radius:var(--border-radius);
+}
+.card-half{
+    height:calc( var(--card-height) / 3);
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
+}
+.face-down{
+    border-color:#fff;
+    background-color:#32c;
+}
+.face-up{
+    border-color:#000;
+    background-color:#fff;
+}
+
+.main-board{
+    display:flex;
+    flex-direction:row;
+    align-items:flex-start;
+    height:50vh;
+}
+.card-column{
+    height:100%;
+    margin: 0 10px;
+}
+.hand{
+    display:flex;
+}
+.hand div{
+    margin:5px;
+}
+
+.red{
+    color:red;
+}
+.black{
+    color:black;
+}
+.symbol{
+    font-size:1.4em;
+}
+.bottom{
+    transform: rotate(180deg);
+    display: inline-block; /* Required for transform to work on inline elements */
+}
+.is-selected{
+    border-color:yellow;
+}
